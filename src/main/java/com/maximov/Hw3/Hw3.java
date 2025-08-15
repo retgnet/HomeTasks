@@ -12,6 +12,7 @@ public class Hw3 {
         checkSign(a, b, c);
         selectColor(11);
         compareNumbers();
+        addOrSubtractAndPrint(10,5,true);
 
 
     }
@@ -31,10 +32,22 @@ public class Hw3 {
         else System.out.println("Green");
 
     }
-    public static void compareNumbers(){
-        int a = 10; int b = 20;
-        if(a >= b) System.out.println("a >= b");
+
+    public static void compareNumbers() {
+        int a = 10;
+        int b = 20;
+        if (a >= b) System.out.println("a >= b");
         else System.out.println("a < b");
+    }
+    public static void addOrSubtractAndPrint(int initValue, int delta, boolean increment){
+        if (increment){
+            initValue += delta;
+            System.out.println(initValue);
+        }
+        else{
+            initValue -= delta;
+            System.out.println(initValue);
+        }
     }
 
 }
