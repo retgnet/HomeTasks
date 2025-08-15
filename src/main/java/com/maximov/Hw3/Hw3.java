@@ -10,6 +10,7 @@ public class Hw3 {
         int b = scan.nextInt();
         int c = scan.nextInt();
         checkSign(a, b, c);
+        selectColor(11);
 
 
     }
@@ -20,5 +21,12 @@ public class Hw3 {
     public static void checkSign(int a, int b, int c){
         if((a + b + c) > 0) System.out.println("Amount is positive");
         else System.out.println("Amount is negative");
+    }
+
+    public static void selectColor(int data) {
+        if(data <= 10) System.out.println("Red");
+        else if (data <= 20) System.out.println("Yellow"); // if data > 10 it`ll automatically be true
+        else System.out.println("Green");
+
     }
 }
