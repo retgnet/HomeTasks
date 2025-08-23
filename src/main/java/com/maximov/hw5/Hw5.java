@@ -5,11 +5,13 @@ import java.util.Arrays;
 public class Hw5 {
     public static void main(String[] args) {
         printString(5, "Lesson");
-        int[] array = new int[]{1, 2, 3, 4, 5, 6, 7, 8, 9};
-        int[] arrayCopy = Arrays.copyOf(array, array.length);
+        int[] array = new int[]{60, 2, 33, 107, 267, 43, 11, 9, 1, 99};
+        int[] arrayCopyForEnlardingArrayElement = Arrays.copyOf(array, array.length);
+        int[] arrayCopyForPrintSumOfHalfArray = Arrays.copyOf(array, array.length);
         arrayInputAndPrint(array);
         fillArrayToNumber(5, array);
-        enlardingArrayElement(10, arrayCopy);
+        enlardingArrayElement(10, arrayCopyForEnlardingArrayElement);
+        printSumOfHalfArray(arrayCopyForPrintSumOfHalfArray);
 
     }
 
@@ -36,6 +38,17 @@ public class Hw5 {
             array[i] += number;
         }
         System.out.println(Arrays.toString(array));
+    }
+    public static void printSumOfHalfArray(int[] array){
+        int[] arrCopyFirstHalf = Arrays.copyOfRange(array, 0, array.length / 2);
+        int[] arrCopySecondHalf = Arrays.copyOfRange(array, array.length / 2, array.length);
+        if(Arrays.stream(arrCopyFirstHalf).sum() > Arrays.stream(arrCopySecondHalf).sum()){
+            System.out.println(Arrays.stream(arrCopyFirstHalf).sum());
+        }
+        else{
+            System.out.println(Arrays.stream(arrCopySecondHalf).sum());
+        }
+
     }
 }
 
