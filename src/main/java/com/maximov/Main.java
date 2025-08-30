@@ -7,12 +7,14 @@ import java.util.Arrays;
 public class Main {
     public static void main(String[] args) {
         int[][] array = new int[][]{{1, 2, 4}, {0, -2, 3}, {30, 0, 19}};
-        int[][] arrayForZeroingDiagonalArray = new int[][]{{1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}};
+        int[][] arrayForZeroingDiagonalArray = new int[][]{{1, 2, 3, 4}, {1, 2, 3, 4}, {1, 2, 3, 4}, {1, 2, 3, 4}};
+        int[][] arrayForSumOfSecondLineOfArray = new int[][]{{1,1,1},{100,200,300}};
 
         System.out.println(sumOfPositiveElements(array));
         printSquare(13);
         System.out.println(Arrays.deepToString(zeroingDiagonalArray(arrayForZeroingDiagonalArray)));
         System.out.println(findMax(array));
+        System.out.println(sumOfSecondLineOfArray(arrayForSumOfSecondLineOfArray));
 
     }
 
@@ -73,6 +75,17 @@ public class Main {
             }
         }
         return maxElementInArray;
+    }
+    public static int sumOfSecondLineOfArray(int[][] array){
+        int sumOfSecondLine = 0;
+        if (array == null || array.length <= 1) {
+            return -1;
+        }
+        int[] secondRow = array[1];
+        for(int num : secondRow){
+            sumOfSecondLine += num;
+        }
+        return sumOfSecondLine;
     }
 
 }
