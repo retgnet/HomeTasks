@@ -6,13 +6,13 @@ import java.util.Arrays;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        int[][] array = new int[][]{{1, 2, 4}, {0, -2, 3}, {0, 0, 19}};
+        int[][] array = new int[][]{{1, 2, 4}, {0, -2, 3}, {30, 0, 19}};
         int[][] arrayForZeroingDiagonalArray = new int[][]{{1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}, {1, 2, 3, 4, 5, 6}};
 
         System.out.println(sumOfPositiveElements(array));
         printSquare(13);
         System.out.println(Arrays.deepToString(zeroingDiagonalArray(arrayForZeroingDiagonalArray)));
-
+        System.out.println(findMax(array));
 
     }
 
@@ -61,4 +61,18 @@ public class Main {
 
         return arrayCopy;
     }
+
+    public static int findMax(int[][] array) {
+        int maxElementInArray = 0;
+
+        for (int i = 0; i < array.length; i++) {
+            for (int j = 0; j < array[1].length; j++) {
+                if (array[i][j] > maxElementInArray) {
+                    maxElementInArray = array[i][j];
+                }
+            }
+        }
+        return maxElementInArray;
+    }
+
 }
