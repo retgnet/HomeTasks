@@ -1,5 +1,7 @@
 package com.maximov;
 
+import com.maximov.user.User;
+
 import java.util.Arrays;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
