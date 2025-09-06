@@ -9,16 +9,24 @@ public class Animal {
     private String name;
     @Getter
     @Setter
-    private int runningSpeed;
+    private double runningSpeed;
     @Getter
     @Setter
-    private int swimmingSpeeed;
+    private double swimmingSpeed;
     @Getter
     @Setter
     private int stamina;
     @Getter
     @Setter
     private boolean isTired;
+
+    public Animal(String name, int stamina, double runningSpeed, double swimmingSpeed) {
+        this.name = name;
+        this.stamina = stamina;
+        this.runningSpeed = runningSpeed;
+        this.swimmingSpeed = swimmingSpeed;
+        this.isTired = false;
+    }
 
 
 }
