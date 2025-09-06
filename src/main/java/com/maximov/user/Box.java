@@ -59,5 +59,14 @@ public class Box {
         System.out.println("Предмет " + removedItem + " извлечен из коробки");
     }
 
+    public void printInfo() {
+        System.out.println("Информация о коробке:");
+        System.out.println("Размеры: " + width + "x" + height + "x" + depth);
+        System.out.println("Цвет: " + color);
+        System.out.println("Состояние: " + (isOpen ? "открыта" : "закрыта"));
+        System.out.println("Содержимое: " + (item != null ? item : "пусто"));
+        System.out.println();
+    }
+
 
 }
