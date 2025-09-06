@@ -9,7 +9,6 @@ public class Box {
     private boolean isOpen; // состояние коробки (открыта/закрыта)
     private String item;    // предмет в коробке
 
-    // Конструктор
     public Box(int width, int height, int depth, String color) {
         this.width = width;
         this.height = height;
@@ -19,15 +18,14 @@ public class Box {
         this.item = null;     // изначально коробка пуста
     }
 
-
-
-
-
-
-
-
-
-
+    public void open() {
+        if (!isOpen) {
+            isOpen = true;
+            System.out.println("Коробка открыта");
+        } else {
+            System.out.println("Коробка уже открыта");
+        }
+    }
 
 
 }
