@@ -9,7 +9,15 @@ public class Box {
     private boolean isOpen; // состояние коробки (открыта/закрыта)
     private String item;    // предмет в коробке
 
-
+    // Конструктор
+    public Box(int width, int height, int depth, String color) {
+        this.width = width;
+        this.height = height;
+        this.depth = depth;
+        this.color = color;
+        this.isOpen = false;  // по умолчанию коробка закрыта
+        this.item = null;     // изначально коробка пуста
+    }
 
 
 
