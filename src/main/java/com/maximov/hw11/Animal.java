@@ -68,5 +68,15 @@ public class Animal {
         return time;
     }
 
+    public void info() {
+        System.out.println("Информация о животном:");
+        System.out.println("Имя: " + name);
+        System.out.println("Выносливость: " + stamina);
+        System.out.println("Состояние: " + (isTired ? "Усталое" : "Отдохнувшее"));
+        System.out.println("Скорость бега: " + runningSpeed + " м/с");
+        System.out.println("Скорость плавания: " + swimmingSpeed + " м/с");
+        System.out.println();
+    }
+
 
 }
