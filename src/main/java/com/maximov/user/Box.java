@@ -45,5 +45,19 @@ public class Box {
         System.out.println("Предмет " + item + " помещен в коробку");
     }
 
+    public void removeItem() {
+        if (!isOpen) {
+            System.out.println("Нельзя достать предмет - коробка закрыта!");
+            return;
+        }
+        if (this.item == null) {
+            System.out.println("В коробке нет предмета!");
+            return;
+        }
+        String removedItem = this.item;
+        this.item = null;
+        System.out.println("Предмет " + removedItem + " извлечен из коробки");
+    }
+
 
 }
