@@ -32,5 +32,18 @@ public class Box {
         System.out.println("Коробка перекрашена в " + color);
     }
 
+    public void putItem(String item) {
+        if (!isOpen) {
+            System.out.println("Нельзя положить предмет - коробка закрыта!");
+            return;
+        }
+        if (this.item != null) {
+            System.out.println("В коробке уже есть предмет!");
+            return;
+        }
+        this.item = item;
+        System.out.println("Предмет " + item + " помещен в коробку");
+    }
+
 
 }
