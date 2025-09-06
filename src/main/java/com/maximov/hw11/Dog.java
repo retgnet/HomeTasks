@@ -5,7 +5,6 @@ public class Dog extends Animal {
         super(name, stamina, runningSpeed, swimmingSpeed);
     }
 
-    @Override
     public double swim(int distance) {
         double time = -1;
 
@@ -14,14 +13,14 @@ public class Dog extends Animal {
             return time;
         }
 
-        if (stamina < distance * 2) {
+        if (stamina < distance) {
             System.out.println(name + " не хватило выносливости для плавания на " + distance + " метров!");
             isTired = true;
             return -1;
         }
 
         time = distance / swimmingSpeed;
-        stamina -= distance * 2;
+        stamina -= distance;
         System.out.println(name + " проплыл " + distance + " метров за " + time + " секунд");
         return time;
     }
