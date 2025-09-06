@@ -28,5 +28,25 @@ public class Animal {
         this.isTired = false;
     }
 
+    public double run(int distance) {
+        double time = -1;
+
+        if (isTired) {
+            System.out.println(name + " У животного появилось состояние усталости!");
+            return time;
+        }
+
+        if (stamina < distance) {
+            System.out.println(name + " Не хватило выносливости для бега на " + distance + " метров!");
+            isTired = true;
+            return -1;
+        }
+
+        time = distance / runningSpeed;
+        stamina -= distance;
+        System.out.println(name + " Пробежал " + distance + " метров за " + time + " секунд");
+        return time;
+    }
+
 
 }
