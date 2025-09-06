@@ -1,5 +1,6 @@
 package com.maximov;
 
+import com.maximov.user.Box;
 import com.maximov.user.User;
 
 public class Main {
@@ -16,11 +17,30 @@ public class Main {
                 new User("Сергеев", "Сергей", "Сергеевич", 1978, "sergey@example.com"),
                 new User("Орлов", "Олег", "Олегович", 1968, "oleg@example.com")
         };
-        for(User user : users){
-            if(user.getAge() > 40){
+        for (User user : users) {
+            if (user.getAge() > 40) {
                 System.out.println(user.toString());
             }
         }
+
+        Box box = new Box(10, 20, 15, "красный");
+
+
+        box.printInfo();
+
+
+        box.putItem("книга");
+        box.open();
+
+        box.putItem("книга");
+
+        box.repaint("зеленый");
+
+        box.printInfo();
+
+        box.removeItem();
+
+        box.close();
     }
 
 }

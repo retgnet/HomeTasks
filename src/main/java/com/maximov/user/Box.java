@@ -27,6 +27,15 @@ public class Box {
         }
     }
 
+    public void close() {
+        if (isOpen) {
+            isOpen = false;
+            System.out.println("Коробка закрыта");
+        } else {
+            System.out.println("Коробка уже закрыта");
+        }
+    }
+
     public void repaint(String newColor) {
         this.color = newColor;
         System.out.println("Коробка перекрашена в " + color);
