@@ -27,5 +27,10 @@ public class Box {
         }
     }
 
+    public void repaint(String newColor) {
+        this.color = newColor;
+        System.out.println("Коробка перекрашена в " + color);
+    }
+
 
 }
