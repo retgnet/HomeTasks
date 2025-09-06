@@ -6,19 +6,19 @@ import lombok.Setter;
 public class Animal {
     @Getter
     @Setter
-    private String name;
+    String name;
     @Getter
     @Setter
-    private double runningSpeed;
+    double runningSpeed;
     @Getter
     @Setter
-    private double swimmingSpeed;
+    double swimmingSpeed;
     @Getter
     @Setter
-    private int stamina;
+    int stamina;
     @Getter
     @Setter
-    private boolean isTired;
+    boolean isTired;
 
     public Animal(String name, int stamina, double runningSpeed, double swimmingSpeed) {
         this.name = name;
