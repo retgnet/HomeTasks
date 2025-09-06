@@ -24,4 +24,8 @@ public class User {
                 "Год Рождения: '" + yearOfBirth + '\'' + "\n" +
                 "e-mail = '" + emailAdress + '\'';
     }
+
+    public int getAge() {
+        return 2025 - yearOfBirth;
+    }
 }
