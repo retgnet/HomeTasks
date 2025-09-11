@@ -31,6 +31,7 @@ public class Main {
 
         box.putItem("книга");
         box.open();
+        box.printInfo();
 
         box.putItem("книга");
 
